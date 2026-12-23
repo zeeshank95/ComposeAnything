@@ -88,6 +88,7 @@ def main():
 
     # 1. Plan a layout for each prompt.
     folders, unplanned = find_folders(args.inputs, args.out)
+    state.wait_for_everyone()  # every GPU lists the missing files before any GPU writes one, so that all share the same list
     with ThreadPoolExecutor(64) as pool:
         list(pool.map(lambda item: write_plan(*item, args.llm), share(list(unplanned.items()))))
     state.wait_for_everyone()
@@ -101,6 +102,7 @@ def main():
     # 2. Generate each object alone and cut it out. An object with an "image" is cut out of that picture instead.
     objects = [(cutout_path(folder, i, obj), obj) for folder in folders for i, obj in enumerate(layouts[folder]["objects"])]
     objects = share([(path, obj) for path, obj in objects if not is_current(path, obj, args.object_steps)])
+    state.wait_for_everyone()
     for path, obj in objects:
         if "image" in obj:
             save_cutout(path, cut_out(segmenter, Image.open(obj["image"])), obj, args.object_steps)
