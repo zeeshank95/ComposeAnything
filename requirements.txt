@@ -1,0 +1,12 @@
+torch>=2.4
+torchvision
+diffusers>=0.43
+transformers
+accelerate
+sentencepiece
+protobuf
+openai
+# for BiRefNet
+timm
+kornia
+einops

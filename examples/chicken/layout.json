@@ -1,0 +1,22 @@
+{
+  "prompt": "a chicken behind a clock",
+  "scene": "A large round clock sits upright and dominates the foreground, while behind it a white-feathered chicken stands visible at the top edge.",
+  "background": "a simple neutral wall",
+  "seed": 33,
+  "objects": [
+    {
+      "name": "clock",
+      "prompt": "A large round clock with bold numbers rests upright.",
+      "box": [220, 400, 800, 950],
+      "depth": 1,
+      "seed": 0
+    },
+    {
+      "name": "chicken",
+      "prompt": "A white-feathered chicken stands and faces slightly left.",
+      "box": [340, 290, 820, 710],
+      "depth": 2,
+      "seed": 0
+    }
+  ]
+}

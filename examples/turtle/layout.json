@@ -1,0 +1,22 @@
+{
+  "prompt": "a bicycle on the top of a turtle",
+  "scene": "A surreal scene where a silver bicycle is carefully balanced atop the broad shell of a large turtle, both objects clearly visible and set against a natural outdoor backdrop.",
+  "background": "natural outdoors",
+  "seed": 36,
+  "objects": [
+    {
+      "name": "bicycle",
+      "prompt": "A classic silver bicycle with slender wheels, seen from the side.",
+      "box": [200, 150, 824, 474],
+      "depth": 1,
+      "seed": 0
+    },
+    {
+      "name": "turtle",
+      "prompt": "A large turtle with a textured shell, facing forward.",
+      "box": [250, 540, 774, 950],
+      "depth": 1,
+      "seed": 0
+    }
+  ]
+}

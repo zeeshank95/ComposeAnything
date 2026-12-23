@@ -1,0 +1,5 @@
+outputs/
+examples/*/image_*.png
+__pycache__/
+*.part
+.DS_Store

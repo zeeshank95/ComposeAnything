@@ -1,0 +1,92 @@
+{
+  "prompt": "two apples, one bag, two dogs, four clocks and three microwaves",
+  "scene": "Two vibrant apples and a tan canvas bag rest in the front. Two dogs, one golden and one black and white, are alert in the center. Above them, four uniquely styled clocks line the back wall, while three colorful microwaves are neatly arranged below them. Background is a soft kitchen wall.",
+  "background": "A soft kitchen wall",
+  "seed": 798,
+  "objects": [
+    {
+      "name": "microwave",
+      "prompt": "A white compact microwave with simple buttons.",
+      "box": [410, 320, 640, 470],
+      "depth": 3,
+      "seed": 0
+    },
+    {
+      "name": "microwave",
+      "prompt": "A retro red microwave with chrome details.",
+      "box": [730, 310, 950, 480],
+      "depth": 3,
+      "seed": 0
+    },
+    {
+      "name": "microwave",
+      "prompt": "A stainless steel microwave with a windowed door.",
+      "box": [120, 305, 360, 480],
+      "depth": 3,
+      "seed": 0
+    },
+    {
+      "name": "clock",
+      "prompt": "A classic round white clock with gold trim.",
+      "box": [270, 110, 470, 270],
+      "depth": 3,
+      "seed": 0
+    },
+    {
+      "name": "clock",
+      "prompt": "A silver wall clock with black numbers is shown face-on.",
+      "box": [60, 100, 260, 260],
+      "depth": 3,
+      "seed": 0
+    },
+    {
+      "name": "clock",
+      "prompt": "A modern digital blue clock in a square case.",
+      "box": [510, 120, 710, 270],
+      "depth": 3,
+      "seed": 0
+    },
+    {
+      "name": "clock",
+      "prompt": "A black vintage clock with roman numerals.",
+      "box": [730, 100, 940, 260],
+      "depth": 3,
+      "seed": 0
+    },
+    {
+      "name": "dog",
+      "prompt": "A playful black and white dog lies with its head raised.",
+      "box": [720, 610, 980, 860],
+      "depth": 2,
+      "seed": 0
+    },
+    {
+      "name": "dog",
+      "prompt": "A fluffy golden dog sits alert, facing slightly left.",
+      "box": [90, 590, 330, 850],
+      "depth": 2,
+      "seed": 0
+    },
+    {
+      "name": "bag",
+      "prompt": "A soft tan canvas bag stands open with handles arched.",
+      "box": [490, 780, 790, 1020],
+      "depth": 1,
+      "seed": 0
+    },
+    {
+      "name": "apple",
+      "prompt": "A shiny red apple with a green leaf sits upright.",
+      "box": [120, 840, 270, 1020],
+      "depth": 1,
+      "seed": 0
+    },
+    {
+      "name": "apple",
+      "prompt": "Another bright green apple with a smooth skin rests gently.",
+      "box": [320, 830, 470, 1020],
+      "depth": 1,
+      "seed": 0
+    }
+  ]
+}

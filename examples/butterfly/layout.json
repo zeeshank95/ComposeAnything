@@ -1,0 +1,22 @@
+{
+  "prompt": "a backpack hidden by a butterfly",
+  "scene": "A vivid butterfly with widespread wings takes the foreground, its size and position obscuring a dark gray backpack standing upright in the background. Soft colors in the scene accentuate the gently blurred distance.",
+  "background": "soft neutral backdrop",
+  "seed": 10,
+  "objects": [
+    {
+      "name": "butterfly",
+      "prompt": "A large vibrant butterfly with open wings, facing forward.",
+      "box": [180, 300, 780, 980],
+      "depth": 1,
+      "seed": 0
+    },
+    {
+      "name": "backpack",
+      "prompt": "A dark gray backpack standing upright with visible zippers.",
+      "box": [350, 150, 900, 600],
+      "depth": 2,
+      "seed": 0
+    }
+  ]
+}

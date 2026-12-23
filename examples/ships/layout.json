@@ -1,0 +1,36 @@
+{
+  "prompt": "three ships sailed alongside one swan",
+  "scene": "Three distinct ships, two large and one wooden, sail smoothly across the blue water in the distance. In the foreground, a pure white swan glides calmly, its graceful form beautifully offset by the rippling surface.",
+  "background": "blue water",
+  "seed": 11,
+  "objects": [
+    {
+      "name": "ship",
+      "prompt": "A large metal ship faces forward, showing its bow.",
+      "box": [50, 90, 350, 470],
+      "depth": 1,
+      "seed": 0
+    },
+    {
+      "name": "ship",
+      "prompt": "A tall metal ship faces ahead with bright details.",
+      "box": [670, 130, 1000, 500],
+      "depth": 1,
+      "seed": 0
+    },
+    {
+      "name": "ship",
+      "prompt": "A small wooden ship is positioned sideways with visible sails.",
+      "box": [390, 250, 640, 560],
+      "depth": 1,
+      "seed": 0
+    },
+    {
+      "name": "swan",
+      "prompt": "A graceful white swan glides on water with its neck curved left.",
+      "box": [350, 700, 790, 950],
+      "depth": 1,
+      "seed": 0
+    }
+  ]
+}
